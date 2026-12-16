@@ -1,0 +1,26 @@
+{
+  "source_file": "sample_-_superstore.xls",
+  "sha256": "5045ed4fec49cae2cc0dfc5ab0d204ba09efa767fe00c996822499e8cc42fbbd",
+  "raw_rows": 10194,
+  "raw_columns": 21,
+  "clean_rows": 10194,
+  "first_order_date": "2023-01-03",
+  "last_order_date": "2026-12-30",
+  "seed": 42,
+  "training_rows": 4181,
+  "validation_rows": 2634,
+  "test_rows": 3379,
+  "model_selected_on_validation": "Gradient Boosting",
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "sklearn": "1.6.1",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "limitations": [
+    "Fictitious demonstration dataset; real-world validity not established",
+    "Sales and Ship Mode assumed known when order is placed",
+    "Profit calculation provenance undocumented",
+    "No causal or user-study evidence",
+    "Power BI manual tests and GitHub publication are not performed by notebook"
+  ]
+}

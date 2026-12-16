@@ -1,0 +1,5 @@
+﻿Ship Mode,Order_Lines,Valid_Shipping_Days,Mean_Days,Median_Days
+First Class,1548,1548,2.182170542635659,2.0
+Same Day,547,547,0.043875685557586835,0.0
+Second Class,1979,1979,3.23799898938858,3.0
+Standard Class,6120,6120,4.995424836601307,5.0

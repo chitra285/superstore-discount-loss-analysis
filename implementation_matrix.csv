@@ -1,0 +1,7 @@
+﻿Objective,CRISP_DM_Stage,Activity,Evidence,Status
+RO1/RQ1,Business/data understanding,Orders audit; historical descriptive summaries,01_data_dictionary; 02_quality_audit; 17_all_*,Python checks and descriptive tables generated
+RO2/RQ2,Preparation/modelling,Chronological split; preprocessing pipelines; four regressors,03_split_summary; 04_feature_boundary; 09_test_model_metrics,Generated
+RO3/RQ3,Evaluation,Validation RMSE selection; held-out MAE/RMSE/R2; baselines,07_validation_tuning_all_candidates; 08_validation_best_models; 09_test_model_metrics; 11_quarterly_robustness; 12_order_cluster_bootstrap,Generated
+RO4/RQ4,Interpretation,Permutation importance; residuals; subgroup and ablation analysis,13_feature_ablation; 14_permutation_importance; 15_group_error_analysis; 16_largest_errors,Generated
+RO5/RQ5,Deployment/evaluation,"Prediction CSVs, KPI references, dashboard import and filter tests",powerbi/*; dashboard_reconciliation_expected.csv,Python export checks passed; Power BI manual tests pending
+All,Reproducibility,"Environment, source hash, seed and repository instructions",documentation/*; models/selected_model.joblib,Local outputs generated; GitHub upload pending

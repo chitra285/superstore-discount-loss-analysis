@@ -1,0 +1,18 @@
+﻿Check,Count,Action
+Raw order lines,10194,Audit
+Missing or invalid order dates,0,Exclude from chronological model
+Missing or invalid target,0,Exclude; never impute target
+Missing order / row identifiers,0,Exclude: grouping and traceability required
+Exact duplicate rows,0,Remove only exact duplicates
+Conflicting repeated row identifiers,0,Exclude all conflicting row IDs
+Missing/non-numeric Sales,0,Training-only imputation for predictor; do not change recorded financial values
+Missing/non-numeric Quantity,0,Training-only imputation for predictor; do not change recorded financial values
+Missing/non-numeric Discount,0,Training-only imputation for predictor; do not change recorded financial values
+Nonpositive sales,0,Exclude invalid transaction lines
+Invalid quantity,0,Exclude invalid transaction lines
+"Discount outside [0,1]",0,Exclude invalid transaction lines
+Negative recorded profit,1901,Retain genuine losses
+Missing ship date,0,Retain; exclude from shipping duration summaries
+Ship date before order date,0,Retain; shipping duration set to missing
+Excluded after deduplication,0,Union of exclusion rules
+Retained order lines,10194,Analysis dataset

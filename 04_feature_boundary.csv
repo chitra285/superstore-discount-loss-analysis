@@ -1,0 +1,19 @@
+﻿Feature,Type,Information boundary
+Sales,Numeric,Known or assumed known at order placement
+Quantity,Numeric,Known or assumed known at order placement
+Discount,Numeric,Known or assumed known at order placement
+Order Month,Numeric,Known or assumed known at order placement
+Order Weekday,Numeric,Known or assumed known at order placement
+Category,Categorical,Known or assumed known at order placement
+Sub-Category,Categorical,Known or assumed known at order placement
+Region,Categorical,Known or assumed known at order placement
+Segment,Categorical,Known or assumed known at order placement
+Ship Mode,Categorical,Known or assumed known at order placement
+Profit,Excluded,Target
+Profit Margin,Excluded,Target-derived
+Loss Indicator,Excluded,Target-derived
+Ship Date,Excluded,Post-order information
+Shipping Days,Excluded,Post-order information
+Customer ID / Order ID / Row ID,Excluded,Identifiers
+Returns,Excluded,Potential post-order information
+Order Year,Excluded,Partition only

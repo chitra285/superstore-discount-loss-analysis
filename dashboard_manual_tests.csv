@@ -1,0 +1,9 @@
+﻿Test_ID,Procedure,Expected,Status,Actual_Observation,Screenshot
+PB01,Import CSV tables with correct numeric/date types,Row counts agree with Python,NOT RUN,,
+PB02,"Historical cards, unfiltered",Match All history expected values,NOT RUN,,
+PB03,"Prediction cards, unfiltered",Match All test expected values,NOT RUN,,
+PB04,Region/category/segment slicers on each page,Match corresponding expected rows,NOT RUN,,
+PB05,Year slicer on historical page,Match year totals and reset correctly,NOT RUN,,
+PB06,Scatter chart and loss-risk filters,Show 2026 actual vs predicted; correct labels,NOT RUN,,
+PB07,Model metrics page,All four models; validation winner flagged,NOT RUN,,
+PB08,Empty selection and filter reset,Blank/zero handled; reset restores baseline,NOT RUN,,

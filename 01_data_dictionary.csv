@@ -1,0 +1,22 @@
+﻿Field,Type,Missing,Unique
+Row ID,int64,0,10194
+Order ID,object,0,5111
+Order Date,datetime64[ns],0,1242
+Ship Date,datetime64[ns],0,1338
+Ship Mode,object,0,4
+Customer ID,object,0,804
+Customer Name,object,0,800
+Segment,object,0,3
+Country/Region,object,0,2
+City,object,0,542
+State/Province,object,0,59
+Postal Code,object,0,654
+Region,object,0,4
+Product ID,object,0,1862
+Category,object,0,3
+Sub-Category,object,0,17
+Product Name,object,0,1849
+Sales,float64,0,6161
+Quantity,int64,0,14
+Discount,float64,0,12
+Profit,float64,0,7597

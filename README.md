@@ -14,7 +14,7 @@ Predicts order-line profit for the Sample Superstore dataset (10,194 order lines
 | Model | Test MAE | Test RMSE | Test R² |
 |---|---|---|---|
 | Dummy Regressor | 64.39 | 240.59 | 0.0000 |
-| Linear Regression | 58.53 | 188.62 | 0.3854 |
+| Linear Regression | 58.53 | 188.62 | 0.3853 |
 | Random Forest | 18.32 | 98.70 | 0.8317 |
 | **Gradient Boosting** | 25.00 | **78.40** | **0.8938** |
 

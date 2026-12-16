@@ -46,5 +46,7 @@ Local use: `pip install -r requirements.txt`, then run the notebook with Jupyter
 - No causal claims; no external validation; no user study of managerial decisions.
 - `selected_model.joblib` should only be loaded in a matching environment (see `requirements.txt`) and only from a trusted source.
 
+- Dataset provenance. sample_-_superstore.xls is a later release of the Sample Superstore dataset: 10,194 order lines (5,111 orders) dated 2023–2026. It contains the original 9,994 US lines plus 200 Canadian lines, with dates nine years later than the original release (2014–2017). The file was used unmodified; its SHA-256 is in run_metadata.json.
+
 ## Citation
 Voleti, C. (2026) *Predictive Retail Profitability Analysis Using Machine Learning and Power BI*. MSc dissertation, GISMA University of Applied Sciences. GitHub repository: https://github.com/chitra285/superstore-discount-loss-analysis

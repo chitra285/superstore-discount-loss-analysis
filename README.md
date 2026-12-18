@@ -64,4 +64,4 @@ Then run the notebook using Jupyter.
 
 Voleti, C. (2026). *Predictive Retail Profitability Analysis Using Machine Learning and Power BI*. MSc dissertation, GISMA University of Applied Sciences.
 
-GitHub repository: https://github.com/chitra285/superstore-discount-loss
+GitHub repository: https://github.com/chitra285/superstore-discount-loss-analysis
